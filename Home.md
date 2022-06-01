@@ -4,4 +4,4 @@ Este projeto é resultado de uma tarefa referente à disciplina de Gerência e C
 A disciplina possui carga horária de 40h e é ministrada pelo professor Juliano Dertzbacher.
 
 ## 📖 Seções
-[Documentação de testes](https://github.com/guilhermeaw/money-solution/wiki/Documenta%C3%A7%C3%A3o-de-testes)
+* [Documentação de testes](https://github.com/guilhermeaw/money-solution/wiki/Documenta%C3%A7%C3%A3o-de-testes)
