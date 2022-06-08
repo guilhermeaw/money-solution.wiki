@@ -24,3 +24,7 @@
 * Renderiza o valor em verde se for do tipo "Entrada";
 * Renderiza o valor em vermelho se for do tipo "Saída";
 * Deve chamar o método de deletar transação quando clicar no botão da lixeira.
+
+### 🚫 WithoutTransactions
+
+* Renderiza o componente com a imagem e o texto indicando que não existem transações.
