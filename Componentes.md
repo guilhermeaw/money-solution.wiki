@@ -11,3 +11,16 @@
 ### 📦 MainContainer
 
 * Renderização do container com cabeçalho e conteúdo.
+
+### 📃 TransactionsList
+
+* Renderização da lista com as transações;
+* Renderizar a lista sem itens, indicando que ela está vazia;
+* Indicador de loading quando estiver carregando a listagem de transações.
+
+### 🔴 TransactionItem
+
+* Renderiza com as informações da transação: título, categoria, valor;
+* Renderiza o valor em verde se for do tipo "Entrada";
+* Renderiza o valor em vermelho se for do tipo "Saída";
+* Deve chamar o método de deletar transação quando clicar no botão da lixeira.
