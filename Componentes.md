@@ -3,8 +3,11 @@
 # Componentes
 
 ### 🔝 Header
-Esse teste valida alguns cenários:
 
 * Renderização do botão de sair, apenas quando o usuário está logado no sistema;
 * Execução de ação ao clicar no botão de sair;
 * Não renderiza botão de sair se o usuário não estiver logado no sistema.
+
+### 📦 MainContainer
+
+* Renderização do container com cabeçalho e conteúdo.
